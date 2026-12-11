@@ -8,6 +8,9 @@
 [submodule "datapackage"]
 	path = datapackage
 	url = https://github.com/djvanderlaan/datapackage
+[submodule "muxpack"]
+	path = muxpack
+	url = https://codeberg.org/cbs-networktools/muxpack.r
 [submodule "reclin2"]
 	path = reclin2
 	url = https://github.com/djvanderlaan/reclin2
